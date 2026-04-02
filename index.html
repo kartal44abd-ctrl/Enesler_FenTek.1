@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arslantepe - The Birth of the State</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora&family=Montserrat&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin:0;
+    font-family:'Lora', serif;
+    background:#0b0b0b;
+    color:#e0e0e0;
+    line-height:1.9;
+}
+
+/* NAVBAR */
+nav {
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(0,0,0,0.9);
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+nav a {
+    color:white;
+    margin:0 20px;
+    text-decoration:none;
+    font-family:'Montserrat';
+}
+
+/* HERO */
+.hero {
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://whc.unesco.org/uploads/thumbs/site_1624_0001-1200-630-20210609101859.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+.hero h1 {
+    font-family:'Cinzel';
+    font-size:4.5rem;
+    color:white;
+}
+
+/* PARALLAX SECTION */
+.parallax {
+    background-attachment:fixed;
+    background-size:cover;
+    background-position:center;
+    padding:120px 20px;
+}
+
+/* CONTENT */
+.container {
+    max-width:1000px;
+    margin:auto;
+}
+h2 {
+    font-family:'Cinzel';
+    color:#d4a373;
+}
+img {
+    width:100%;
+    border-radius:10px;
+    margin:30px 0;
+}
+
+/* QUOTE */
+.quote {
+    font-style:italic;
+    text-align:center;
+    font-size:1.6rem;
+    color:#e9edc9;
+    margin:80px 0;
+}
+
+/* TIMELINE */
+.timeline {
+    border-left:3px solid #d4a373;
+    padding-left:20px;
+}
+.timeline div {
+    margin-bottom:30px;
+}
+
+/* FOOTER */
+footer {
+    background:black;
+    padding:50px;
+    text-align:center;
+}
+</style>
+
+<!-- BURAYA ARKA PLAN RESMİ KODU GELECEK -->
+<style>
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    /* BURAYA RESMİNİ KOYACAKSIN */
+    background: url('data:image/jpeg;base64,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');
+
+    background-size: cover;
+    background-position: center;
+    opacity: 0.15;
+    z-index: -1;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<a href="#history">History</a>
+<a href="#palace">Palace</a>
+<a href="#bureaucracy">Bureaucracy</a>
+<a href="#warfare">Warfare</a>
+<a href="#timeline">Timeline</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div>
+<h1>ARSLANTEPE</h1>
+<p>The Birthplace of the First State</p>
+</div>
+</div>
+
+<!-- HISTORY -->
+<div class="container" id="history">
+<h2>The Origins of Civilization</h2>
+
+<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/64/7a/78/malatya-s-most-important.jpg?w=900&h=500&s=1">
+
+<p>
+Arslantepe Mound, located in Eastern Anatolia, represents one of the earliest known centers of political organization in human history. Dating back to the 6th millennium BCE, it provides a continuous archaeological record documenting the transformation of human societies.
+</p>
+
+<p>
+By around 3300 BCE, the site witnessed a fundamental shift: egalitarian village structures gave way to hierarchical systems of governance. This transformation marks one of the earliest examples of a centralized state system emerging outside Mesopotamia.
+</p>
+
+<p>
+Arslantepe is not only an ancient settlement, but also a key place for understanding how complex societies began. Archaeologists discovered that people living here slowly changed their way of life. At first, they lived in small farming communities, but over time, they started to build larger structures and organize themselves in a more controlled way.
+</p>
+
+<p>
+One of the most important discoveries is that Arslantepe shows the transition from simple village life to a system where some people had more power than others. This change is very important in human history because it represents the early stages of state formation.
+</p>
+</div>
+
+<!-- PARALLAX IMAGE -->
+<div class="parallax" style="background-image:url('https://whc.unesco.org/uploads/thumbs/site_1624_0002-1200-630-20210609101859.jpg');"></div>
+
+<!-- PALACE -->
+<div class="container" id="palace">
+<h2>The First Palace in History</h2>
+
+<p>
+The Arslantepe palace complex is widely considered the oldest known administrative palace in the world. Constructed from mudbrick, it functioned as a political and economic center rather than a royal residence.
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt1q2-xfogFRYabPSkNynFzD3Sxvjs2kmlIw&s">
+
+<p>
+Its corridors, storage facilities, and ceremonial halls reveal a highly structured society. Control over food and labor was centralized, indicating the presence of a ruling elite.
+</p>
+
+<p>
+The palace at Arslantepe is different from later palaces because it was not built for kings to live in luxury. Instead, it was mainly used for managing resources such as food, tools, and labor. This shows that the leaders were more focused on control and organization than comfort.
+</p>
+
+<p>
+Inside the palace, researchers found large storage rooms filled with grains and other goods. These findings suggest that the rulers controlled food distribution, which gave them strong authority over the people living in the region.
+</p>
+</div>
+
+<div class="quote">
+"The rise of Arslantepe marks the birth of organized political power."
+</div>
+
+<!-- BUREAUCRACY -->
+<div class="container" id="bureaucracy">
+<h2>The Birth of Bureaucracy</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEUQ1hJaMkE6VQUEL5JuXSyCQsDh2OTqqhVw&s">
+
+<p>
+Thousands of clay sealings, known as cretulae, were discovered at the site. These were used to secure goods and record transactions, forming one of the earliest administrative systems in history.
+</p>
+
+<p>
+This innovation demonstrates that economic control and governance systems were already highly sophisticated long before writing became widespread.
+</p>
+
+<p>
+The use of clay sealings in Arslantepe is one of the earliest examples of record-keeping in history. These small objects were used to close containers and doors, showing that a system of control already existed.
+</p>
+
+<p>
+Each sealing had a unique mark, which likely represented a person or an authority. This means that even before writing systems became common, people had already developed ways to manage economic activities and keep track of goods.
+</p>
+</div>
+
+<!-- WARFARE -->
+<div class="container" id="warfare">
+<h2>The First Swords and Rise of Power</h2>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Ej50EQqHBOfAJTAcvpQV8KUMcRzzxFE5EQ&s">
+
+<p>
+Excavations revealed the world's oldest known swords, dating to approximately 3000 BCE. These weapons symbolize the emergence of a warrior elite class.
+</p>
+
+<p>
+This marks a turning point in human history, where authority began to be reinforced not only through administration but also through military power.
+</p>
+
+<p>
+The discovery of early swords in Arslantepe is very important because it shows the beginning of organized violence and warfare. These weapons were not simple tools; they were carefully designed and made from metal, which required advanced knowledge.
+</p>
+
+<p>
+This suggests that certain groups or individuals had access to better technology and power. As a result, society became more divided, and leaders could use force to protect or expand their influence.
+</p>
+</div>
+
+<!-- TIMELINE -->
+<div class="container" id="timeline">
+<h2>Historical Timeline</h2>
+
+<div class="timeline">
+<div><strong>6000 BCE:</strong> First settlement begins</div>
+<div><strong>3300 BCE:</strong> First palace and state system emerges</div>
+<div><strong>3000 BCE:</strong> First swords appear</div>
+<div><strong>2000 BCE:</strong> Cultural transformations continue</div>
+<div><strong>2021:</strong> UNESCO World Heritage recognition</div>
+</div>
+
+<p>
+Arslantepe continues to be an important archaeological site today. Researchers from different countries are still studying the area to better understand early human societies. Every new discovery helps us learn more about how modern civilization began.
+</p>
+
+<p>
+The recognition by UNESCO in 2021 shows that Arslantepe is not only important for Turkey, but for the entire world. It is considered a shared heritage of humanity.
+</p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+<h3>Sources</h3>
+
+<p>
+<a href="https://whc.unesco.org/en/list/1624/" target="_blank">UNESCO World Heritage Centre</a>
+</p>
+
+<p>
+<a href="https://en.wikipedia.org/wiki/Arslantepe" target="_blank">Wikipedia - Arslantepe</a>
+</p>
+<p>
+<a href="https://turkisharchaeonews.net" target="_blank">Turkish Archaeological News</a>
+</p>
+<br>
+<p><strong>BY ENESLER WEB DESİGNER</strong></p>
+
+</footer>
+
+</body>
+</html>
